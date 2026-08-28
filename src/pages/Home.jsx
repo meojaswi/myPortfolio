@@ -21,7 +21,7 @@ export default function Home() {
         style={{ animationDelay: "1100ms" }}
       >
         Exploring software, systems, and creative web engineering.
-        This is where I document my projects, experiments, and writing.
+       <div>This is where I document my projects, experiments, and writing.</div> 
       </p>
     </section>
   );
