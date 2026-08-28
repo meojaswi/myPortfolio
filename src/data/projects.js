@@ -20,4 +20,11 @@ export const projects = [
     tech: ["Arduino", "MQ135", "ESP8266", "IoT"],
     link: "",
   },
+  {
+    title: "Notch",
+    description:
+      "An AI powered notch for Windows systems..",
+    tech: ["Arduino", "MQ135", "ESP8266", "IoT"],
+    link: "",
+  },
 ];
