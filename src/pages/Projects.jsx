@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { projects } from "../utils/projects";
 
 export default function Projects() {
+  
   return (
     <section className="space-y-6">
       <h1
