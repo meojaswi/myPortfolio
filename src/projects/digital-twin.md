@@ -1,6 +1,6 @@
 ---
 title: Digital Twin
-status: in progress
+status: done
 date: 2026-08-01
 timeline: August, 2026
 description: An AI-powered Digital Twin system using RAG and LangChain to generate intelligent, context-aware responses.
