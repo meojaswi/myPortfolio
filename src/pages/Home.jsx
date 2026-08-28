@@ -20,7 +20,7 @@ export default function Home() {
         className="text-neutral-400 leading-relaxed text-sm sm:text-base reveal-line"
         style={{ animationDelay: "1100ms" }}
       >
-        CSE student exploring software, systems, and creative web engineering.
+        Exploring software, systems, and creative web engineering.
         This is where I document my projects, experiments, and writing.
       </p>
     </section>

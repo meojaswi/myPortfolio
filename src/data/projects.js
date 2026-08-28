@@ -7,7 +7,7 @@ export const projects = [
     link: "https://safe75.onrender.com/",
   },
   {
-    title: "Digital Twin",
+    title: "Digital Twin- Rag Based App",
     description:
       "An AI-powered Digital Twin system using RAG and LangChain to generate intelligent, context-aware responses.",
     tech: ["Python", "LangChain", "RAG"],
