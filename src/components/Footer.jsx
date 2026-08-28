@@ -1,22 +1,22 @@
 import { FaEnvelope, FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
-import { FaX } from "react-icons/fa6";
+
 const links = [
   //   { label: "x", href: "https://x.com/doer_one",icon:FaX },
   {
     label: "instagram",
     href: "https://instagram.com/me.ojaswi",
-    icon: <FaInstagram/>,
+    icon: <FaInstagram />,
   },
   {
     label: "linkedin",
     href: "https://linkedin.com/in/krojaswi",
-    icon: <FaLinkedin/>,
+    icon: <FaLinkedin />,
   },
-  { label: "github", href: "https://github.com/meojaswi", icon: <FaGithub/> },
+  { label: "github", href: "https://github.com/meojaswi", icon: <FaGithub /> },
   {
     label: "email",
     href: "mailto:contactojaswi4work@gmail.com",
-    icon: <FaEnvelope/>,
+    icon: <FaEnvelope />,
   },
 ];
 
@@ -32,8 +32,7 @@ export default function Footer() {
             href={l.href}
             {...(!isMail && { target: "_blank", rel: "noreferrer" })}
           >
-
-          {l.icon}
+            {l.icon}
             <span>{l.label}</span>
           </a>
         );
