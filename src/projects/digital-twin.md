@@ -15,7 +15,7 @@ tech:
   - FastAPI
 live:
 github: https://github.com/meojaswi
-order: 2
+order: 3
 ---
 
 ### what it does

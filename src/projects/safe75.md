@@ -16,7 +16,7 @@ tech:
   - JavaScript
 live: https://safe75.onrender.com/
 github: https://github.com/meojaswi/safe75
-order: 3
+order: 2
 ---
 
 ### what it does
