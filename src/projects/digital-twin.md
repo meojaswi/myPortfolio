@@ -1,6 +1,6 @@
 ---
 title: Digital Twin
-status: done
+status: in progress
 date: 2026-08-01
 timeline: August, 2026
 description: An AI-powered Digital Twin system using RAG and LangChain to generate intelligent, context-aware responses.
@@ -13,7 +13,7 @@ tech:
   - RAG
   - Vector DB
   - FastAPI
-live:
+live: 
 github: https://github.com/meojaswi
 order: 3
 ---
@@ -24,3 +24,4 @@ order: 3
 - Retrieval-Augmented Generation (RAG) pipeline for accurate contextual recall
 - Interactive conversational interface mimicking user reasoning and knowledge
 - Fast semantic search over historical writing and project logs
+

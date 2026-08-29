@@ -26,3 +26,4 @@ order: 2
 - Real-time logging of attended and missed classes
 - Persistent cloud storage for user subjects and attendance records
 - Responsive, mobile-friendly interface for quick daily updates
+
