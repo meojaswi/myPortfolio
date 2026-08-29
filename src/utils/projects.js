@@ -12,4 +12,5 @@ export const projects = Object.entries(files)
     const { data, content } = matter(raw);
     return { slug, ...data, content };
   })
+  .filter((p) => !p.draft)
   .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
