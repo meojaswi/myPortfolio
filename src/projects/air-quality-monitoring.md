@@ -3,7 +3,7 @@ title: Air Quality Monitoring System
 status: done
 date: 2025-11-01
 timeline: November, 2025
-draft:false
+draft: false
 description: An IoT-based system that measures air pollution levels and displays real-time air quality data.
 type: IoT & Embedded Systems
 for: Environmental monitoring

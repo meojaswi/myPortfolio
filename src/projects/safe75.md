@@ -3,7 +3,7 @@ title: Safe75
 status: done
 date: 2026-07-01
 timeline: July, 2026
-draft:false
+draft: false
 description: A web application that helps students track subject-wise attendance and maintain the required 75% attendance.
 type: Full-stack Web App
 for: College students
