@@ -3,6 +3,7 @@ title: Notch
 status: ongoing
 date: 2026-08-01
 timeline: August, 2026
+draft:true
 description: A dynamic-island-inspired overlay for Windows that surfaces notifications, media controls, and system status in a sleek floating widget.
 type: Desktop App
 for: Productivity & UI enhancement
