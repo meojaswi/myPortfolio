@@ -1,4 +1,10 @@
-# 1.25x and the Case of the Wrong Zoom
+---
+title: 1.25x and the Case of the Wrong Zoom
+date: 2026-08-29
+category: technical field note
+author: Ojaswi
+updated: 2026-08-29
+---
 
 I shipped an update to my portfolio and noticed something weird almost immediately.
 
