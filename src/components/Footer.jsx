@@ -22,7 +22,7 @@ const links = [
 
 export default function Footer() {
   return (
-    <footer className="ixed bottom-0 left-0 w-full border-t border-neutral-800 bg-neutral-950/80 backdrop-blur-sm px-4 py-4 flex gap-4 text-sm ">
+    <footer className="fixed bottom-0 left-0 w-full border-t border-neutral-800 bg-neutral-950/80 backdrop-blur-sm px-4 py-4 flex gap-4 text-sm ">
       {links.map((l) => {
         const isMail = l.href.startsWith("mailto:");
         return (
