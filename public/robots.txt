@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://my-portfolio-black-xi-ae6um3pvp6.vercel.app/sitemap.xml

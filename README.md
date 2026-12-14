@@ -1,16 +1,25 @@
-# React + Vite
+# Kumar Ojaswi: portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Source for [my portfolio site](https://my-portfolio-black-xi-ae6um3pvp6.vercel.app). Built with React, TypeScript, Vite and Tailwind CSS, and deployed on Vercel.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requires Node.js 22.13 or newer.
 
-## React Compiler
+```sh
+npm install
+npm run dev      # dev server
+npm run lint     # ESLint
+npm run build    # type-check, build and prerender into dist/
+npm run preview  # serve the production build
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Edit it
 
-## Expanding the ESLint configuration
+All text, links and project data are in `src/data/content.ts`; components only render it. Replace `public/resume.pdf` to update the resume.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+When you add or remove a project, update `public/sitemap.xml` too. If the domain changes, update `site.url` in `content.ts`, `public/sitemap.xml` and `public/robots.txt`.
+
+## How it's built
+
+`npm run build` also runs `scripts/prerender.mjs`, which writes static HTML for the homepage and each `/projects/:slug` page with its own title and preview tags. React then hydrates those pages in the browser.
